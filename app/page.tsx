@@ -59,7 +59,7 @@ export default async function Component() {
                 </span>
               </h2>
               <p className="text-2xl text-gray-200 mb-12 max-w-3xl mx-auto font-light tracking-wide leading-relaxed">
-                Join the premier platform for NFT art curation, tokenization, and recognition.
+                Join ASKNIGHTS for NFT art curation, phygitals and the redchip-to-bluechip view.
                 <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent font-medium">
                   Start your journey
                 </span>{" "}
@@ -80,7 +80,7 @@ export default async function Component() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-2 border-purple-500/50 text-purple-200 hover:bg-purple-500/20 text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400 group"
+                  className="border-2 border-purple-500/50 bg-transparent text-purple-200 hover:bg-purple-500/20 hover:text-white text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400 group"
                 >
                   <Link href="/contact">Contact the team</Link>
                 </Button>

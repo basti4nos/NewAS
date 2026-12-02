@@ -55,9 +55,16 @@ export function mediumLabel(mime: string, previewStill = false): string {
   return previewStill ? `${base} preview still` : base
 }
 
-export function aiBadge(ai: "generated" | "assisted" | null | undefined): string | null {
+export function aiBadge(
+  ai: "generated" | "assisted" | null | undefined,
+  artist: string,
+  tool?: string | null,
+): string | null {
   if (ai === "generated") return "AI-generated"
-  if (ai === "assisted") return "AI-assisted"
+  if (ai === "assisted") {
+    const label = `Made with the help of AI by ${artist}`
+    return tool ? `${label} (tool: ${tool})` : label
+  }
   return null
 }
 
