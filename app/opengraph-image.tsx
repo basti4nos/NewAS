@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og"
 
-export const alt = "ASKNIGHTS - Premier NFT Art Platform"
+export const alt = "ASKNIGHTS - NFT Art Curation"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -35,7 +35,7 @@ export default function OpenGraphImage() {
           Elevate digital art
         </div>
         <div style={{ display: "flex", marginTop: 28, fontSize: 28, color: "#d4d4d8", maxWidth: 760 }}>
-          Curation, tokenization, and recognition for NFT art.
+          Curation, phygitals and the redchip-to-bluechip view.
         </div>
       </div>
     ),

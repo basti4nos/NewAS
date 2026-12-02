@@ -5,7 +5,7 @@ const services = [
   {
     id: "curation",
     title: "Art Curation",
-    description: "Expert curation of exceptional digital artworks. Our team identifies and showcases the most innovative and valuable NFT art pieces.",
+    description: "Selective curation of digital art. Our team identifies and showcases innovative NFT art, including phygitals, through the redchip-to-bluechip view.",
     icon: Eye,
     color: "purple",
     features: ["Expert Art Selection", "Quality Verification", "Trend Analysis"]
@@ -20,11 +20,11 @@ const services = [
   },
   {
     id: "awards",
-    title: "Awards & Recognition",
-    description: "Celebrate outstanding achievements in digital art. Our awards program recognizes top creators and their contributions to the NFT space.",
+    title: "Awards",
+    description: "No awards programme is running yet. Any call, dates and decision-makers will be announced here first.",
     icon: Trophy,
     color: "cyan",
-    features: ["Annual Art Awards", "Community Recognition", "Exclusive Showcases"]
+    features: ["Awards: coming later"]
   }
 ]
 
