@@ -161,7 +161,7 @@ function toPublic(work: ScheduledWork, preview: boolean): PublicWork {
     mediumLabel: mediumLabel(work.mediaMime, Boolean(work.previewStill)),
     phygital: Boolean(work.phygital),
     ai,
-    aiLabel: aiBadge(ai),
+    aiLabel: aiBadge(ai, work.artist),
     previewStill: Boolean(work.previewStill),
     releaseDate: work.releaseDate,
     releaseLabel: formatWeekdayLong(work.releaseDate),
