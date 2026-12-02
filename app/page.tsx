@@ -80,7 +80,7 @@ export default async function Component() {
                   asChild
                   size="lg"
                   variant="outline"
-                  className="border-2 border-purple-500/50 text-purple-200 hover:bg-purple-500/20 text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400 group"
+                  className="border-2 border-purple-500/50 bg-transparent text-purple-200 hover:bg-purple-500/20 hover:text-white text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400 group"
                 >
                   <Link href="/contact">Contact the team</Link>
                 </Button>
