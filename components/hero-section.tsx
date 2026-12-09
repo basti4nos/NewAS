@@ -12,7 +12,7 @@ export function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto text-center">
         <Badge className="mb-8 bg-gradient-to-r from-purple-600/30 to-pink-600/30 border-purple-500/50 text-purple-200 px-6 py-2 text-lg font-medium backdrop-blur-sm animate-fade-in-up">
           <Star className="w-5 h-5 mr-3 animate-spin" style={{ animationDuration: "3s" }} />
-          Top NFT Art Platform
+          NFT art curation
         </Badge>
 
         <div className="space-y-6 mb-12">
@@ -27,7 +27,7 @@ export function HeroSection() {
         </div>
 
         <p className="text-2xl md:text-3xl text-gray-200 mb-16 max-w-4xl mx-auto leading-relaxed font-light tracking-wide animate-fade-in-up-delayed">
-          Premier NFT art curation, tokenization, and awards platform.
+          Curated NFT art, phygitals and the redchip-to-bluechip view.
           <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent font-medium">
             Discover, create, and celebrate
           </span>{" "}
@@ -50,7 +50,7 @@ export function HeroSection() {
             asChild
             size="lg"
             variant="outline"
-            className="border-2 border-purple-500/50 text-purple-200 hover:bg-purple-500/20 text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400"
+            className="border-2 border-purple-500/50 bg-transparent text-purple-200 hover:bg-purple-500/20 hover:text-white text-xl px-12 py-6 font-bold tracking-wide backdrop-blur-sm transform hover:scale-110 transition-all duration-500 hover:border-purple-400"
           >
             <a href={`mailto:${contactEmail}?subject=Artist%20submission`}>
               <Mail className="mr-3 w-6 h-6" />

@@ -6,9 +6,9 @@ import { siteUrl } from '@/lib/site'
 const inter = Inter({ subsets: ['latin'], display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'ASKNIGHTS - Premier NFT Art Platform | Curation, Tokenization & Awards',
-  description: 'Discover, create, and celebrate digital art on ASKNIGHTS. Premier NFT art curation, tokenization, and awards platform. Join the digital art revolution.',
-  keywords: 'NFT, digital art, art curation, tokenization, blockchain art, crypto art, digital artists, NFT platform, art awards, digital collectibles',
+  title: 'ASKNIGHTS - NFT Art Curation | Phygitals & Redchip to Bluechip',
+  description: 'Discover, create, and celebrate digital art on ASKNIGHTS. NFT art curation, phygitals and the redchip-to-bluechip view.',
+  keywords: 'NFT, digital art, art curation, tokenization, blockchain art, crypto art, digital artists, phygitals, redchip to bluechip, digital collectibles',
   authors: [{ name: 'ASKNIGHTS Team' }],
   creator: 'ASKNIGHTS',
   publisher: 'ASKNIGHTS',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'ASKNIGHTS - Premier NFT Art Platform',
-    description: 'Discover, create, and celebrate digital art on ASKNIGHTS. Premier NFT art curation, tokenization, and awards platform.',
+    title: 'ASKNIGHTS - NFT Art Curation',
+    description: 'Discover, create, and celebrate digital art on ASKNIGHTS. NFT art curation, phygitals and the redchip-to-bluechip view.',
     url: siteUrl,
     siteName: 'ASKNIGHTS',
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'ASKNIGHTS - Premier NFT Art Platform',
+        alt: 'ASKNIGHTS - NFT Art Curation',
       },
     ],
     locale: 'en_US',
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ASKNIGHTS - Premier NFT Art Platform',
-    description: 'Discover, create, and celebrate digital art on ASKNIGHTS. Premier NFT art curation, tokenization, and awards platform.',
+    title: 'ASKNIGHTS - NFT Art Curation',
+    description: 'Discover, create, and celebrate digital art on ASKNIGHTS. NFT art curation, phygitals and the redchip-to-bluechip view.',
     images: ['/opengraph-image'],
     creator: '@top_NFT_art',
   },

@@ -4,3 +4,8 @@ export const social = {
   x: "https://x.com/top_NFT_art",
   instagram: "https://www.instagram.com/asknights/",
 } as const
+export const legalEmail = "seb@asknights.org"
+export const companyName = "ASKNIGHTS LIMITED"
+export const companyNumber = "12905811"
+export const registeredOffice = "128 City Road, London, EC1V 2NX"
+export const legalLastUpdated = "December 2026"
