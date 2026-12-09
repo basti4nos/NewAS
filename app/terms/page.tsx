@@ -2,7 +2,15 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { LegalList, LegalSection } from "@/components/legal-section"
 import { PageShell } from "@/components/page-shell"
-import { companyName, companyNumber, legalEmail, legalLastUpdated, registeredOffice } from "@/lib/site"
+import {
+  companyName,
+  companyNumber,
+  contactEmail,
+  icoRegistration,
+  legalEmail,
+  legalLastUpdated,
+  registeredOffice,
+} from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Terms · ASKNIGHTS",
@@ -104,8 +112,16 @@ export default function TermsPage() {
 
       <LegalSection title="Contact and changes">
         <p>
-          Questions about these terms: {mail}. We may update these terms; the date at the top shows the
-          latest version.
+          Questions about these terms: {mail}. For artist submissions, partnerships and press, email{" "}
+          <a href={`mailto:${contactEmail}`} className="text-white underline-offset-4 hover:underline">
+            {contactEmail}
+          </a>
+          . How we handle personal data, including our Information Commissioner&rsquo;s Office registration{" "}
+          {icoRegistration}, is on our{" "}
+          <Link href="/privacy" className="text-white underline-offset-4 hover:underline">
+            Privacy page
+          </Link>
+          . We may update these terms; the date at the top shows the latest version.
         </p>
       </LegalSection>
     </PageShell>
