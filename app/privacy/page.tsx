@@ -1,7 +1,14 @@
 import type { Metadata } from "next"
 import { LegalList, LegalSection } from "@/components/legal-section"
 import { PageShell } from "@/components/page-shell"
-import { companyName, companyNumber, legalEmail, legalLastUpdated, registeredOffice } from "@/lib/site"
+import {
+  companyName,
+  companyNumber,
+  icoRegistration,
+  legalEmail,
+  legalLastUpdated,
+  registeredOffice,
+} from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Privacy · ASKNIGHTS",
@@ -23,7 +30,8 @@ export default function PrivacyPage() {
       <p>
         This page explains how {companyName} (&ldquo;ASKNIGHTS&rdquo;, &ldquo;we&rdquo;) uses personal
         data. We are a company registered in England and Wales (company number {companyNumber}, registered
-        office {registeredOffice}). We are the controller of the data described here.
+        office {registeredOffice}). We are the controller of the data described here. We are registered
+        with the Information Commissioner&rsquo;s Office under reference {icoRegistration}.
       </p>
 
       <LegalSection title="What this website collects">
@@ -31,6 +39,11 @@ export default function PrivacyPage() {
           This site has no accounts, no payment flow and no contact form. It does not use analytics,
           advertising or tracking scripts, and it does not set cookies of its own. The only personal data
           we receive comes from the ways you choose to contact us, and from ordinary web server records.
+        </p>
+        <p>
+          Visitors to asknights.org also pass through Cloudflare, which may set a short-lived security
+          cookie and record the IP address to block abusive traffic. That cookie is not an advertising
+          cookie, and we do not use it to recognise you across other sites.
         </p>
         <LegalList>
           <li>
@@ -76,10 +89,30 @@ export default function PrivacyPage() {
       </LegalSection>
 
       <LegalSection title="Who we share it with">
+        <p>Only with the providers that run this site and our email, and where the law requires:</p>
+        <LegalList>
+          <li>
+            <strong className="text-white">Vercel</strong> hosts this website and keeps the server records
+            described above.
+          </li>
+          <li>
+            <strong className="text-white">Cloudflare</strong> serves asknights.org and runs the security
+            check in front of that domain.
+          </li>
+          <li>
+            <strong className="text-white">Bluehost</strong> receives email sent to @asknights.org, at
+            mail.asknights.org.
+          </li>
+          <li>
+            <strong className="text-white">X and Instagram</strong>, if you message us there. Those
+            platforms handle your message under their own rules.
+          </li>
+        </LegalList>
         <p>
-          Only with providers that help us run the site and our mailboxes, such as web hosting and email
-          services, and where the law requires. Some providers may handle data outside the UK. Where they
-          do, we expect a UK-recognised safeguard to be in place.
+          Vercel, Cloudflare and Bluehost may process this data outside the UK, including in the United
+          States. Where they do, we rely on a safeguard UK law recognises: the UK Extension to the EU-US
+          Data Privacy Framework where that provider is certified under it, or the UK International Data
+          Transfer Agreement or Addendum.
         </p>
       </LegalSection>
 
@@ -88,7 +121,7 @@ export default function PrivacyPage() {
           <li>Emails and submissions that do not lead to anything: up to 12 months after the last message.</li>
           <li>Correspondence with artists, partners and press we work with: up to 24 months after our last contact, unless we agree otherwise.</li>
           <li>Records we must keep by law, such as company and accounting records: for the legal period, usually six years.</li>
-          <li>Server records: kept by our hosting provider for a short period under its own settings.</li>
+          <li>Server records: kept by Vercel for a short period under its own settings.</li>
         </LegalList>
       </LegalSection>
 
@@ -104,7 +137,8 @@ export default function PrivacyPage() {
         </LegalList>
         <p>
           To use any of these rights, email {mail}. We will answer within one month. If you are unhappy
-          with our response, you can complain to the Information Commissioner&rsquo;s Office at{" "}
+          with our response, you can complain to the Information Commissioner&rsquo;s Office (our
+          registration is {icoRegistration}) at{" "}
           <a
             href="https://ico.org.uk"
             target="_blank"
